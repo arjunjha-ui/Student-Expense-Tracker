@@ -46,6 +46,8 @@ python expense_tracker.py
 ## Output
 - Total Monthly Expense
 - Expense Pie Chart
+- ## Conclusion
+This project demonstrates how Python can be used to solve real-life budgeting problems for students.
 
 ## Future Scope
 - Add user input system
